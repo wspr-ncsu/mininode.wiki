@@ -1,4 +1,6 @@
-## Steps:
+# Introduction:
+This tutorial consists of two parts. In the first part, we will show you how to install and test the application. In the second part we will reduce the demo application that we crafted.
+
 ## Part-One:
 ### 1. Installation
 * Clone the repository: `git clone https://github.com/wspr-ncsu/mininode`
