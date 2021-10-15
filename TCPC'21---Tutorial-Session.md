@@ -1,4 +1,5 @@
 ## Steps:
+## Part-One:
 ### 1. Installation
 * Clone the repository: `git clone https://github.com/wspr-ncsu/mininode`
 * Navigate to the **mininode/src/** directory: `cd mininode/src`
@@ -15,12 +16,22 @@ We provide **test-module/** and test scripts for each of the reduction modes to 
 
 You can analyze the results of the fine-grain and the coarse-grain reduction modes by navigating to the folders `mininode.fine/` and `mininode.coarse/`, respectively. The folders created automatically during the reduction of the test-module application. Notice that both versions deleted unused files (modules), and fine-grain reduction removed unused functions as well. 
 
+## Part-Two:
+### 1. Install demo-app
+The demo-app provides two main functionality: (1) deletes the specified directory recursively, (2) reads the specified YAML file and prints it out in JSON format. 
+* Clone the demo application: `git clone https://github.com/igibek/tpcp-demo`
+* Navigate to the cloned directory: `cd tpcp-demo/` 
+* Install all the dependencies: `npm install`
 
-### 2. Install dummy application
-* Clone the dummy application: `git clone https://coming-soon`
-* Navigate to the cloned directory and Install all the dependencies: `cd coming-soon/ && npm install`
-* Test if the application is working correctly. The application works correctly if you can delete the specified directory recursively
+### 2. Test the application
+* Create a temporary directory that we are going to delete: `mkdir -p a/b/c/d`
+* Recursively delete the directory: `node remove.js ./a`
+* Read the provided (or any YAML file): `node read.js cats.yml`
 
-### 3. Reduce the dummy application
-* 
+### 3. Reduce the demo-app
+* Navigate to the parent directory of the demo-app
+* Run mininode in coarse-grain mode: `mininode tpcp-demo/ -d tpcp-coarse/`
+* Run mininode in fine-grain mode: `mininode tpcp-demo/ -d tpcp-fine --mode fine`
+* Test both reduced version by following the steps above
+
   
