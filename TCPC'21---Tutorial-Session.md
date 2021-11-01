@@ -28,7 +28,7 @@ The demo-app provides two main functionality: (1) removes the specified director
 ### 2. Test the application
 * Create a temporary directory that we are going to delete: `mkdir -p a/b/c/d`
 * Recursively remove the directory by running: (1) `node main.js --remove ./a` or (2) `node remove.js ./a`
-* Read the provided (or any YAML file) by running: (1) `node main.js --read cats.yml` or (2) `node read.js cats.yml`
+* Read the provided (or any YAML file) by running: (1) `node main.js --read heroes.yml` or (2) `node read.js heroes.yml`
 
 ### 3. Reduce the demo-app
 * Navigate to the parent directory of the demo-app
